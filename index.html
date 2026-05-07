@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GYIC - Empowering young people to create the future they desire.">
+    <title>GYIC | Empowering Youth, Observing Rights</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="logo.jpg" alt="GYIC Logo" class="nav-logo">
+                <span class="logo-text">GYIC</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#impact">Our Impact</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="blog.html">Articles</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <a href="#donate" class="btn btn-primary btn-sm">Donate</a>
+                <button class="mobile-menu-btn"><i class="ph ph-list"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-overlay"></div>
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1920" alt="Youth Empowerment" class="slide-img">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <span class="badge">Youth Empowerment</span>
+                        <h1>Inspiring the Leaders of Tomorrow</h1>
+                        <p>We provide the tools, mentorship, and platform for young people to build a just and equitable future.</p>
+                        <div class="hero-btns">
+                            <a href="volunteer.html" class="btn btn-primary">Join as Volunteer</a>
+                            <a href="#impact" class="btn btn-secondary">Learn Our Story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision section-padding bg-alt">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card mission reveal">
+                    <div class="mv-icon"><i class="ph ph-target"></i></div>
+                    <h2>Our Mission</h2>
+                    <p>To empower and inspire young people through sustainable development initiatives, advocacy, and direct support, ensuring they have the agency to shape their own destinies.</p>
+                </div>
+                
+                <div class="mv-card vision reveal highlight">
+                    <div class="mv-icon"><i class="ph ph-eye"></i></div>
+                    <h2>Our Vision</h2>
+                    <p class="vision-statement">"A just society where all young people are inspired and empowered to create the future they desire, and their human rights and dignity fully observed."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-stats section-padding" id="impact">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Our Impact So Far</h2>
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="15000">0</span>
+                    <span class="stat-label">Youth Empowered</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="45">0</span>
+                    <span class="stat-label">Communities Reached</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="120">0</span>
+                    <span class="stat-label">Active Volunteers</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="12">0</span>
+                    <span class="stat-label">Success Stories</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The GYIC Quality: Interactive Timeline -->
+    <section class="timeline section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Our Journey of Impact</h2>
+            <div class="timeline-container mt-5">
+                <div class="timeline-item reveal">
+                    <div class="time">2021</div>
+                    <div class="content">
+                        <h3>Foundation</h3>
+                        <p>GYIC was founded with a small group of 5 mentors and a big vision for the youth.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="time">2023</div>
+                    <div class="content">
+                        <h3>Regional Expansion</h3>
+                        <p>Reached over 10 communities and launched our digital literacy centers.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="time">2025</div>
+                    <div class="content">
+                        <h3>Global Recognition</h3>
+                        <p>Partnering with international organizations to scale our mentorship models.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section-padding bg-alt">
+        <div class="container text-center">
+            <div class="newsletter-card reveal">
+                <h2>Stay Updated</h2>
+                <p>Join our monthly newsletter to get success stories and opportunities delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer section-padding">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>GYIC</h3>
+                <p>Empowering young people to create the future they desire.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="blog.html">Articles</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>Email: info@gyic.org</p>
+                <p>Phone: +1 234 567 890</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
